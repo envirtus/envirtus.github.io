@@ -1,0 +1,6 @@
+*.bak
+Thumbs.db
+node_modules/
+*_backup*/
+website_backup*/
+.playwright-mcp/
