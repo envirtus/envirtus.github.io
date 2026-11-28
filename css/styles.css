@@ -2653,3 +2653,10 @@ a:hover.back-to-top {
 .btn-solid-reg, .btn-outline-reg, .btn-solid-lg, .btn-outline-lg { font-size: 0.9rem !important; }
 .cards-2 .button-container .btn-solid-reg, .cards-2 .button-container .btn-outline-reg { padding-left: 0.4rem; padding-right: 0.4rem; }
 .cards-2 .button-container { padding-left: 1.25rem; padding-right: 1.25rem; gap: 0.6rem; }
+
+/* v21: spacing between stacked large buttons (phones) */
+.btn-solid-lg, .btn-outline-lg { margin: 0 0.35rem 0.9rem !important; }
+.header .btn-solid-lg { margin-right: 0.35rem !important; }
+@media (max-width: 575px) {
+  .btn-solid-lg, .btn-outline-lg { display: block; width: 100%; max-width: 20rem; margin: 0 auto 0.9rem !important; text-align: center; box-sizing: border-box; }
+}
