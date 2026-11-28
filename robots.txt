@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://envirtus.github.io/sitemap.xml
