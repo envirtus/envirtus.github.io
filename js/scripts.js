@@ -122,18 +122,18 @@
 	var a = 0;
 	$(window).scroll(function() {
 		if ($('#counter').length) { // checking if CountTo section exists in the page, if not it will not run the script and avoid errors	
-			var oTop = $('#counter').offset().top - window.innerHeight;
+			var oTop = $('#counter').offset().top - window.innerHeight - 150;
 			if (a == 0 && $(window).scrollTop() > oTop) {
 			$('.counter-value').each(function() {
 				var $this = $(this),
 				countTo = $this.attr('data-count');
 				$({
-				countNum: $this.text()
+				countNum: 0
 				}).animate({
 					countNum: countTo
 				},
 				{
-					duration: 2000,
+					duration: 600,
 					easing: 'swing',
 					step: function() {
 					$this.text(Math.floor(this.countNum));
