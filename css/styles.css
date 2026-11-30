@@ -2511,7 +2511,7 @@ a:hover.back-to-top {
 .tabs .area-2 { background-image: url('../images/products/pipeline/dashboard.jpg'); }
 
 /* 5. Contrast */
-.section-title { color: #8a6a24; font-family: "Montserrat", sans-serif; font-weight: 700; }
+.section-title { color: #c1564c; font-family: "Montserrat", sans-serif; font-weight: 700; }
 .form-1 .section-title, .cta-band .section-title { color: var(--gold); }
 .tabs .tabs-title { color: #8a6a24; }
 .tabs .nav-tabs .nav-link { color: var(--navy); }
