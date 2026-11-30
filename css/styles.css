@@ -2469,7 +2469,8 @@ a:hover.back-to-top {
 .form-2 .contact-social { margin-top: 2rem; }
 .form-2 .handle { margin-top: 0.5rem; }
 .tabs .tabs-title { margin-bottom: 1rem; color: var(--gold); }
-.footer .footer-social .fa-stack { margin-right: 0.25rem; }
+.footer .footer-social { display: flex; flex-wrap: nowrap; align-items: center; white-space: nowrap; }
+.footer .footer-social .fa-stack { flex: 0 0 auto; margin-right: 0.25rem; }
 .footer .footer-social .hexagon, .footer .footer-social .fa-stack-1x { color: #fff; }
 .filter .element-item img { aspect-ratio: 4/3; object-fit: cover; }
 .cards-2 .col-lg-12 { display: flex; flex-wrap: wrap; align-items: stretch; }
@@ -2531,6 +2532,7 @@ a:hover.back-to-top {
 .footer .footer-social .fa-stack { width: 2.5rem; height: 2.5rem; margin-right: 0.35rem; }
 .footer .footer-social .fa-stack .hexagon { position: absolute; width: 2.5rem; height: 2.5rem; }
 .footer .footer-social .fa-stack-1x { line-height: 2.5rem; font-size: 1rem; }
+@media (min-width: 768px) and (max-width: 1199px) { .footer .footer-social .fa-stack { width: 2rem; height: 2rem; margin-right: 0.2rem; } .footer .footer-social .fa-stack .hexagon { width: 2rem; height: 2rem; background-size: contain; } .footer .footer-social .fa-stack-1x { line-height: 2rem; font-size: 0.85rem; } }
 .counter { padding-top: 2.5rem; padding-bottom: 3rem; }
 
 /* v3 fixes */
