@@ -2516,6 +2516,7 @@ a:hover.back-to-top {
 .tabs .tabs-title { color: #8a6a24; }
 .tabs .nav-tabs .nav-link { color: var(--navy); }
 .tabs .nav-tabs .nav-link.active, .tabs .nav-tabs .nav-link:hover { color: #8a6a24; }
+.tabs .nav-tabs .nav-link, .tabs .nav-tabs .nav-link.active, .tabs .nav-tabs .nav-link:hover, .tabs .nav-tabs .nav-link:focus { background: transparent; border-color: transparent; }
 .fa-stack .hexagon { background: url('../images/hexagon-green.svg') center center no-repeat !important; background-size: contain !important; }
 .fa-stack:hover .hexagon { background: url('../images/hexagon-green.svg') center center no-repeat !important; background-size: contain !important; filter: brightness(1.12); }
 .fa-stack .fa-stack-1x, .fa-stack:hover .fa-stack-1x { color: var(--navy) !important; left: 0; width: 100%; text-align: center; }
