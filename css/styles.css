@@ -2666,3 +2666,7 @@ a:hover.back-to-top {
 @media (max-width: 575px) {
   .header .btn-solid-lg, .header .btn-outline-lg, .cta-band .btn-solid-lg, .cta-band .btn-outline-lg, .form-2 .btn-solid-lg, .form-2 .btn-outline-lg { margin: 0 auto 0.9rem !important; width: 100%; max-width: 20rem; }
 }
+
+/* Adaptable tab: one list with two items, full width (items on one line, two lines max) */
+.tabs #tab-2 .list-unstyled { display: block; width: 100%; margin-top: 1.25rem; }
+.tabs #tab-2 .list-unstyled .media { margin-bottom: 1rem; }
