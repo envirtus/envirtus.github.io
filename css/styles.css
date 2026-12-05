@@ -2673,3 +2673,20 @@ a:hover.back-to-top {
 
 /* Sous-titres (h2) des sections sur fond clair : couleur demandee par l'utilisateur (2026-11-30) */
 .basic-1 h2, .cards-2 h2, .accordion h2, .slider h2, .filter h2, .form-2 h2 { color: #D89790; }
+
+/*************************/
+/*  Featured product     */
+/*************************/
+.cards-2 .featured-product { display: flex; align-items: stretch; width: 100%; margin-bottom: 3.5rem; border: 2px solid var(--gold); border-radius: 0.5rem; overflow: hidden; background-color: #fff; box-shadow: 0 0.75rem 2rem rgba(16, 24, 64, 0.12); text-align: left; }
+.cards-2 .featured-product .featured-image { position: relative; flex: 0 0 55%; display: flex; align-items: center; background-color: #141c45; }
+.cards-2 .featured-product .featured-image img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; display: block; }
+.cards-2 .featured-product .badge-new { position: absolute; top: 1rem; right: 1rem; z-index: 2; padding: 0.3rem 0.8rem; border-radius: 1rem; background-color: var(--gold); color: #fff; font: 700 0.75rem/1.2 "Montserrat", sans-serif; letter-spacing: 0.08em; }
+.cards-2 .featured-product .featured-body { flex: 1 1 auto; padding: 2.25rem 2.5rem; display: flex; flex-direction: column; justify-content: center; }
+.cards-2 .featured-product .featured-kicker { margin-bottom: 0.25rem; color: var(--gold); font-weight: 700; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.cards-2 .featured-product h3 { text-align: left; }
+.cards-2 .featured-product .button-container { margin-top: 0.5rem; padding: 0; border: 0; background: transparent; max-width: 24rem; }
+@media (max-width: 991px) {
+	.cards-2 .featured-product { flex-direction: column; }
+	.cards-2 .featured-product .featured-image { flex-basis: auto; }
+	.cards-2 .featured-product .featured-body { padding: 1.75rem 1.5rem; }
+}
