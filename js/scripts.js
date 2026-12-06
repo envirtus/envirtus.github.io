@@ -60,6 +60,16 @@
     });
     
 
+    /* Hero carousel - Swiper */
+    if (document.querySelector('.hero-slider')) {
+        new Swiper('.hero-slider', {
+            loop: true,
+            autoplay: { delay: 4500, disableOnInteraction: false },
+            speed: 600,
+            pagination: { el: '.hero-pagination', clickable: true }
+        });
+    }
+
     /* Card Slider - Swiper */
 	var cardSlider = new Swiper('.card-slider', {
 		autoplay: {
