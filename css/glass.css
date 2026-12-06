@@ -204,3 +204,51 @@ body.glass .header .hero-carousel .swiper-slide-active .hero-text > * { animatio
 body.glass .header .hero-carousel .swiper-slide-active .hero-text > *:nth-child(2) { animation-delay: 0.30s; }
 body.glass .header .hero-carousel .swiper-slide-active .hero-text > *:nth-child(3) { animation-delay: 0.38s; }
 body.glass .header .hero-carousel .swiper-slide-active .hero-text > *:nth-child(4) { animation-delay: 0.46s; }
+
+/* =====================================================================
+   MODE SOMBRE (option) — activé par le bouton lune du menu,
+   mémorisé dans le navigateur. Le mode clair reste le défaut.
+   ===================================================================== */
+html[data-theme="dark"] {
+	--g-bg: #0a0f1f;
+	--g-ink: #e9edf8;
+	--g-mut: #a0abc6;
+	--g-line: rgba(255, 255, 255, 0.08);
+	--g-gold3: #f3c65c;
+	--g-glass: linear-gradient(125deg, rgba(60, 76, 128, 0.50) 0%, rgba(19, 27, 51, 0.30) 40%, rgba(19, 27, 51, 0.45) 100%);
+	--g-glass-strong: linear-gradient(125deg, rgba(70, 88, 145, 0.60) 0%, rgba(19, 27, 51, 0.45) 40%, rgba(19, 27, 51, 0.6) 100%);
+	--g-border: rgba(255, 255, 255, 0.13);
+	--g-shadow: 0 30px 60px -28px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+	--g-shadow-hover: 0 44px 80px -30px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(243, 198, 92, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+	color-scheme: dark;
+}
+html[data-theme="dark"] .g-aurora::before { background: radial-gradient(closest-side, rgba(87, 94, 235, 0.38), transparent); }
+html[data-theme="dark"] .g-aurora::after { background: radial-gradient(closest-side, rgba(46, 158, 150, 0.28), transparent); }
+html[data-theme="dark"] .g-aurora i { background: radial-gradient(closest-side, rgba(224, 165, 38, 0.24), transparent); }
+html[data-theme="dark"] .g-aurora b { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'><g fill='none' stroke='%23F3C65C' stroke-opacity='.10' stroke-width='1'><path d='M28 0 L56 16.2 L56 48.5 L28 64.7 L0 48.5 L0 16.2 Z'/><path d='M28 64.7 L28 97'/></g></svg>"); }
+html[data-theme="dark"] body.glass .section-title { border-color: rgba(243, 198, 92, 0.35); background: rgba(243, 198, 92, 0.08); box-shadow: none; }
+html[data-theme="dark"] body.glass .navbar-custom, html[data-theme="dark"] body.glass .navbar-custom.top-nav-collapse { background: linear-gradient(180deg, rgba(10, 15, 31, 0.62), rgba(10, 15, 31, 0.38)) !important; border-bottom-color: rgba(255, 255, 255, 0.08); box-shadow: 0 10px 30px -18px rgba(0, 0, 0, 0.7); }
+html[data-theme="dark"] body.glass .btn-outline-lg, html[data-theme="dark"] body.glass .btn-outline-reg, html[data-theme="dark"] body.glass .filter .button-group a.button, html[data-theme="dark"] body.glass .header .hero-arrow, html[data-theme="dark"] body.glass .slider .swiper-button-prev, html[data-theme="dark"] body.glass .slider .swiper-button-next { border-color: rgba(255, 255, 255, 0.16) !important; background: linear-gradient(125deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04)) !important; box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.7); }
+html[data-theme="dark"] body.glass .btn-outline-lg, html[data-theme="dark"] body.glass .btn-outline-reg { color: var(--g-ink) !important; }
+html[data-theme="dark"] body.glass .filter .button-group a.button.is-checked { background: linear-gradient(135deg, #f3c65c, #b8861c) !important; color: #141b2e !important; }
+html[data-theme="dark"] body.glass .header .hero-arrow::before { border-color: #fff; }
+html[data-theme="dark"] body.glass .header .hero-dot { background: rgba(255, 255, 255, 0.18); }
+html[data-theme="dark"] body.glass .accordion .collapsed .circle-numbering { background: rgba(255, 255, 255, 0.06) !important; }
+html[data-theme="dark"] body.glass .cta-band .container::after { background: linear-gradient(125deg, rgba(20, 30, 62, 0.92), rgba(12, 18, 40, 0.9)), radial-gradient(600px 300px at 10% 0%, rgba(224, 165, 38, 0.25), transparent 70%), var(--g-bg); }
+html[data-theme="dark"] body.glass .footer { background: linear-gradient(180deg, rgba(19, 27, 51, 0.6), rgba(10, 15, 31, 0.5)) !important; border-top-color: rgba(255, 255, 255, 0.08); }
+html[data-theme="dark"] body.glass .copyright { background: rgba(10, 15, 31, 0.6) !important; }
+html[data-theme="dark"] body.glass .mfp-bg { background: #04060d; opacity: 0.85; }
+@media (max-width: 767px) { html[data-theme="dark"] body.glass .navbar-custom .navbar-collapse { background: rgba(10, 15, 31, 0.85); } body.glass .navbar-custom .nav-item .nav-link::after { display: none; } }
+html[data-theme="dark"] body.glass .spinner-wrapper { background: var(--g-bg); }
+
+/* bouton clair / sombre (dans le menu) */
+.g-theme { display: inline-flex; align-items: center; justify-content: center; width: 2.4rem; height: 2.4rem; margin-left: 0.9rem; padding: 0; border: 1px solid rgba(255, 255, 255, 0.95); border-radius: 50%; background: linear-gradient(125deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.4)); color: #141b2e; box-shadow: 0 8px 18px -10px rgba(15, 23, 48, 0.45), inset 0 1px 0 #fff; cursor: pointer; transition: transform 0.35s var(--g-ease), background 0.35s; vertical-align: middle; }
+.g-theme:hover { transform: rotate(-18deg) scale(1.06); }
+.g-theme svg { width: 1.1rem; height: 1.1rem; }
+.g-theme .g-sun { display: none; }
+html[data-theme="dark"] .g-theme { border-color: rgba(255, 255, 255, 0.16); background: linear-gradient(125deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04)); color: #f3c65c; box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.7); }
+html[data-theme="dark"] .g-theme .g-sun { display: block; }
+html[data-theme="dark"] .g-theme .g-moon { display: none; }
+/* changement de thème en douceur */
+html.g-theming body.glass, html.g-theming body.glass * { transition: background-color 0.45s ease, color 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease !important; }
+body.glass .navbar-custom .navbar-brand, body.glass .navbar-custom .navbar-brand:hover, body.glass .navbar-custom .navbar-brand:focus { text-decoration: none; }

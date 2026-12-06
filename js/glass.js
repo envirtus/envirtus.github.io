@@ -21,6 +21,23 @@
 	}
 	window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
+
+	// bouton clair / sombre (clair par défaut, choix mémorisé)
+	var root = doc.documentElement, logo = doc.querySelector('.navbar-brand.logo-image img');
+	function applyLogo() { if (logo) { logo.src = root.getAttribute('data-theme') === 'dark' ? 'images/logo-light.png' : 'images/logo-dark.png'; } }
+	applyLogo();
+	doc.querySelectorAll('.g-theme').forEach(function (btn) {
+		btn.addEventListener('click', function () {
+			var dark = root.getAttribute('data-theme') !== 'dark';
+			root.classList.add('g-theming');
+			if (dark) { root.setAttribute('data-theme', 'dark'); } else { root.removeAttribute('data-theme'); }
+			try { localStorage.setItem('envirtus_theme', dark ? 'dark' : 'light'); } catch (e) {}
+			btn.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+			applyLogo();
+			setTimeout(function () { root.classList.remove('g-theming'); }, 500);
+		});
+	});
+
 	// halo qui suit la souris sur les panneaux en verre
 	var spotSel = '.cards-2 .card, .cards-2 .featured-product, .cards-1 .card, .accordion .item, .tabs .tabs-container, .slider .card, .counter-center .cell, .filter .element-item, .cta-band .container';
 	doc.querySelectorAll(spotSel).forEach(function (el) {
