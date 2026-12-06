@@ -38,6 +38,16 @@
 		});
 	});
 
+	// titre discret aligné à gauche sur le logo (écrans ≥ 768 px)
+	var tag = doc.querySelector('.g-tagline'), brand = doc.querySelector('.navbar-brand img');
+	function alignTag() {
+		if (!tag || !brand) { return; }
+		tag.style.marginLeft = '0px';
+		if (window.innerWidth < 768) { return; }
+		tag.style.marginLeft = (brand.getBoundingClientRect().left - tag.getBoundingClientRect().left) + 'px';
+	}
+	var tagT; alignTag(); window.addEventListener('resize', function () { alignTag(); clearTimeout(tagT); tagT = setTimeout(alignTag, 450); }); window.addEventListener('load', alignTag);
+
 	// halo qui suit la souris sur les panneaux en verre
 	var spotSel = '.cards-2 .card, .cards-2 .featured-product, .cards-1 .card, .accordion .item, .tabs .tabs-container, .slider .card, .counter-center .cell, .filter .element-item';
 	doc.querySelectorAll(spotSel).forEach(function (el) {
