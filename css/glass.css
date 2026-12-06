@@ -323,3 +323,32 @@ body.glass a.back-to-top:hover { transform: translateY(calc(-50% - 3px)); }
 /* bouton « haut de page » agrandi de 50 % */
 body.glass a.back-to-top { width: 4.5rem; height: 4.5rem; }
 body.glass a.back-to-top::after { width: 1.05rem; height: 1.05rem; margin: -0.27rem 0 0 -0.525rem; border-top-width: 3.5px; border-left-width: 3.5px; }
+/* icônes des cartes « Ready to use… » : grises au repos, dorées au survol (pas de remplissage) */
+body.glass .cards-1 .fa-stack { --sb: #b8861c; --sb2: #f3c65c; }
+body.glass .cards-1 .fa-stack .fa-stack-1x { color: var(--g-mut) !important; }
+body.glass .cards-1 .fa-stack .hexagon::before { display: none; }
+body.glass .cards-1 .card:hover .fa-stack .fa-stack-1x, body.glass .cards-1 .fa-stack:hover .fa-stack-1x { color: var(--g-gold3) !important; transform: scale(1.12); }
+html[data-theme="dark"] body.glass .cards-1 .card:hover .fa-stack .fa-stack-1x, html[data-theme="dark"] body.glass .cards-1 .fa-stack:hover .fa-stack-1x { color: var(--g-gold2) !important; }
+/* onglets « Simple / Adaptable / Supported » : sélecteur en pilule de verre, sur une ligne */
+body.glass .tabs .nav-tabs#envTabs { display: inline-flex; flex-wrap: nowrap; gap: 0.25rem; padding: 0.3rem; margin-bottom: 1.4rem; border: 1px solid rgba(255, 255, 255, 0.95); border-radius: 999px; background: linear-gradient(140deg, rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.45)); -webkit-backdrop-filter: blur(6px) saturate(1.6); backdrop-filter: blur(6px) saturate(1.6); box-shadow: 0 10px 22px -14px rgba(15, 23, 48, 0.45), inset 0 1px 0 #fff; }
+body.glass .tabs #envTabs .nav-item { margin: 0; }
+body.glass .tabs #envTabs .nav-link { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0; padding: 0.6rem 1.15rem; border-radius: 999px; font: 700 1rem/1 "Montserrat", sans-serif; white-space: nowrap; text-decoration: none !important; color: var(--g-mut) !important; transition: background 0.35s var(--g-ease), color 0.3s, box-shadow 0.35s var(--g-ease), transform 0.35s var(--g-ease); }
+body.glass .tabs #envTabs .nav-link .fas { margin: 0; font-size: 0.85rem; vertical-align: 0; }
+body.glass .tabs #envTabs .nav-link:hover { color: var(--g-gold3) !important; background: rgba(255, 255, 255, 0.7) !important; }
+body.glass .tabs #envTabs .nav-link.active { color: #141b2e !important; background: linear-gradient(140deg, var(--g-gold2), var(--g-gold)) !important; box-shadow: 0 8px 18px -8px rgba(184, 134, 28, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.6) !important; }
+@media (max-width: 575px) { body.glass .tabs .nav-tabs#envTabs { display: flex; width: 100%; gap: 0.15rem; } body.glass .tabs #envTabs .nav-item { flex: 1 1 0; min-width: 0; } body.glass .tabs #envTabs .nav-link { width: 100%; justify-content: center; gap: 0.3rem; padding: 0.6rem 0.4rem; font-size: 0.82rem; } body.glass .tabs #envTabs .nav-link .fas { font-size: 0.72rem; } }
+@media (max-width: 380px) { body.glass .tabs #envTabs .nav-link .fas { display: none; } }
+html[data-theme="dark"] body.glass .tabs .nav-tabs#envTabs { border-color: rgba(255, 255, 255, 0.14); background: linear-gradient(140deg, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.04)); box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.7); }
+html[data-theme="dark"] body.glass .tabs #envTabs .nav-link:hover { color: var(--g-gold2) !important; background: rgba(255, 255, 255, 0.08) !important; }
+html[data-theme="dark"] body.glass .tabs #envTabs .nav-link.active { color: #141b2e !important; }
+/* bloc « How it works » : titre au-dessus, image et questions alignées en haut */
+body.glass .band .accordion { flex-wrap: wrap; align-items: flex-start; row-gap: 2.2rem; }
+body.glass .accordion .acc-head { flex: 0 0 100%; text-align: center; }
+body.glass .accordion .acc-head h2 { margin: 0.9rem auto 0; max-width: 52rem; }
+body.glass .band .accordion .area-1 { align-self: flex-start; }
+/* tablette (768–1199 px) : menu sans débordement, icônes sociales seulement dans contact + pied de page */
+@media (min-width: 768px) and (max-width: 1199px) {
+	body.glass .navbar-custom .social-icons { display: none !important; }
+	body.glass .navbar-custom .nav-item .nav-link { padding-left: 0.55rem; padding-right: 0.55rem; }
+}
+body.glass .footer .footer-social { flex-wrap: wrap; row-gap: 0.55rem; }
