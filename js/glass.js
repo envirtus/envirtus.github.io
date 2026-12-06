@@ -39,7 +39,7 @@
 	});
 
 	// halo qui suit la souris sur les panneaux en verre
-	var spotSel = '.cards-2 .card, .cards-2 .featured-product, .cards-1 .card, .accordion .item, .tabs .tabs-container, .slider .card, .counter-center .cell, .filter .element-item, .cta-band .container';
+	var spotSel = '.cards-2 .card, .cards-2 .featured-product, .cards-1 .card, .accordion .item, .tabs .tabs-container, .slider .card, .counter-center .cell, .filter .element-item';
 	doc.querySelectorAll(spotSel).forEach(function (el) {
 		el.classList.add('g-spot');
 		el.addEventListener('pointermove', function (e) {
