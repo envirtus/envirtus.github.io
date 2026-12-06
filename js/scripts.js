@@ -60,14 +60,31 @@
     });
     
 
-    /* Hero carousel - Swiper */
-    if (document.querySelector('.hero-slider')) {
-        new Swiper('.hero-slider', {
-            loop: true,
-            autoplay: { delay: 4500, disableOnInteraction: false },
-            speed: 600,
-            pagination: { el: '.hero-pagination', clickable: true }
-        });
+    /* Hero carousel - Swiper (fade, progress dots, pause on hover) */
+    var heroEl = document.querySelector('.hero-carousel');
+    if (heroEl) {
+        var DELAY = 6000, timer = null, paused = false;
+        var hero = new Swiper('.hero-carousel', { effect: 'fade', fadeEffect: { crossFade: true }, speed: 700, allowTouchMove: true, simulateTouch: true });
+        var dotsEl = heroEl.querySelector('.hero-dots');
+        heroEl.style.setProperty('--hero-delay', (DELAY / 1000) + 's');
+        for (var d = 0; d < hero.slides.length; d++) {
+            var b = document.createElement('button'); b.type = 'button'; b.className = 'hero-dot'; b.setAttribute('aria-label', 'Slide ' + (d + 1));
+            b.setAttribute('data-i', d); dotsEl.appendChild(b);
+        }
+        var dots = dotsEl.querySelectorAll('.hero-dot');
+        function mark() {
+            for (var k = 0; k < dots.length; k++) { dots[k].className = 'hero-dot' + (k < hero.activeIndex ? ' is-done' : (k === hero.activeIndex ? ' is-active' : '')); }
+            void dotsEl.offsetWidth;
+        }
+        function arm() { clearTimeout(timer); if (!paused) { timer = setTimeout(function () { go((hero.activeIndex + 1) % hero.slides.length); }, DELAY); } }
+        function go(i) { hero.slideTo(i, 700); }
+        hero.on('slideChange', function () { mark(); heroEl.classList.remove('is-paused'); arm(); });
+        dotsEl.addEventListener('click', function (e) { var t = e.target.closest('.hero-dot'); if (t) { go(parseInt(t.getAttribute('data-i'), 10)); } });
+        heroEl.querySelector('.hero-next').addEventListener('click', function () { go((hero.activeIndex + 1) % hero.slides.length); });
+        heroEl.querySelector('.hero-prev').addEventListener('click', function () { go((hero.activeIndex - 1 + hero.slides.length) % hero.slides.length); });
+        heroEl.addEventListener('mouseenter', function () { paused = true; clearTimeout(timer); heroEl.classList.add('is-paused'); });
+        heroEl.addEventListener('mouseleave', function () { paused = false; heroEl.classList.remove('is-paused'); arm(); });
+        mark(); arm();
     }
 
     /* Card Slider - Swiper */
