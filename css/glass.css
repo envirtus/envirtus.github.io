@@ -352,3 +352,4 @@ body.glass .band .accordion .area-1 { align-self: flex-start; }
 	body.glass .navbar-custom .nav-item .nav-link { padding-left: 0.55rem; padding-right: 0.55rem; }
 }
 body.glass .footer .footer-social { flex-wrap: wrap; row-gap: 0.55rem; }
+body.glass .band .accordion { height: auto !important; min-height: 0; }
