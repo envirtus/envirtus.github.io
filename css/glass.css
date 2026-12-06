@@ -353,3 +353,8 @@ body.glass .band .accordion .area-1 { align-self: flex-start; }
 }
 body.glass .footer .footer-social { flex-wrap: wrap; row-gap: 0.55rem; }
 body.glass .band .accordion { height: auto !important; min-height: 0; }
+/* titre discret sous le menu */
+body.glass .header .header-content { padding-top: 6.4rem; }
+body.glass .header .g-tagline { margin: 0 0 2.1rem; font: 600 0.8rem/1.2 "Montserrat", sans-serif; letter-spacing: 0.22em; text-transform: uppercase; text-align: left; color: rgba(86, 97, 122, 0.55); }
+html[data-theme="dark"] body.glass .header .g-tagline { color: rgba(255, 255, 255, 0.4); }
+@media (max-width: 767px) { body.glass .header .g-tagline { margin-bottom: 1.4rem; font-size: 0.7rem; letter-spacing: 0.16em; text-align: center; } }
