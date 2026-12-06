@@ -297,3 +297,9 @@ html[data-theme="dark"] body.glass .fa-stack a[href*="pinterest"] { --sb: #ff4d5
 html[data-theme="dark"] body.glass .fa-stack .hexagon { background: linear-gradient(140deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04)) !important; border-color: rgba(255, 255, 255, 0.16); box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
 html[data-theme="dark"] body.glass .fa-stack a[href*="x.com"]:hover .fa-stack-1x { color: #0f1419 !important; }
 @media (prefers-reduced-motion: reduce) { body.glass .fa-stack:hover .hexagon::after { animation: none; opacity: 0; } }
+/* cartes « Ready to use / Built to adapt / Guided setup » : même hauteur, alignées */
+@media (min-width: 992px) {
+	body.glass .cards-1 .col-lg-12 { display: flex; justify-content: center; align-items: stretch; }
+	body.glass .cards-1 .card { display: flex; flex-direction: column; flex: 0 1 21rem; }
+	body.glass .cards-1 .card > .fa-stack { align-self: flex-start; margin-left: 0; margin-right: 0; }
+}
