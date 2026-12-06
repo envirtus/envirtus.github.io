@@ -2699,14 +2699,13 @@ a:hover.back-to-top {
 .header .hero-title { margin-bottom: 0.75rem; color: #fff; font-size: clamp(1.6rem, 3.1vw, 2.4rem); line-height: 1.2; }
 .header .hero-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .header .hero-buttons .btn-solid-lg, .header .hero-buttons .btn-outline-lg { margin: 0 !important; }
-.header .hero-image img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 0.75rem; box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.45); }
-.header .hero-image { overflow: hidden; border-radius: 0.75rem; }
-.header .swiper-slide-active .hero-image img { animation: heroZoom 9s ease-out both; }
+.header .hero-image { overflow: hidden; border-radius: 0.75rem; box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.45); transform: translateZ(0); }
+.header .hero-image img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; transform: scale(1) translateZ(0); transform-origin: 50% 50%; will-change: transform; backface-visibility: hidden; transition: transform 0s linear 0.9s; }
+.header .swiper-slide-active .hero-image img { transform: scale(1.045) translateZ(0); transition: transform 7.5s linear 0s; }
 .header .swiper-slide-active .hero-text > * { animation: heroUp 0.7s ease-out both; }
 .header .swiper-slide-active .hero-text > *:nth-child(2) { animation-delay: 0.08s; }
 .header .swiper-slide-active .hero-text > *:nth-child(3) { animation-delay: 0.16s; }
 .header .swiper-slide-active .hero-text > *:nth-child(4) { animation-delay: 0.24s; }
-@keyframes heroZoom { from { transform: scale(1.06); } to { transform: scale(1); } }
 @keyframes heroUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .header .hero-controls { position: absolute; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: center; gap: 1rem; z-index: 5; }
 .header .hero-arrow { width: 2.6rem; height: 2.6rem; padding: 0; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 50%; background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(6px); cursor: pointer; position: relative; transition: background-color 0.2s, border-color 0.2s; }
@@ -2726,7 +2725,7 @@ a:hover.back-to-top {
 	.header .hero-image { margin-top: 1.5rem; }
 	.header .hero-dot { width: 1.6rem; }
 }
-@media (prefers-reduced-motion: reduce) { .header .swiper-slide-active .hero-image img, .header .swiper-slide-active .hero-text > * { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .header .swiper-slide-active .hero-image img { transition: none; transform: none; } .header .swiper-slide-active .hero-text > * { animation: none; } }
 
 /* Featured product cards: height follows the image (v38) */
 @media (max-width: 1199px) {
