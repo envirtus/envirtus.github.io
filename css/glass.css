@@ -317,3 +317,9 @@ body.glass a.back-to-top:hover::after { border-color: #fff; transform: translate
 html[data-theme="dark"] body.glass a.back-to-top { border-color: rgba(255, 255, 255, 0.16); background: linear-gradient(140deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04)) !important; box-shadow: 0 10px 22px -10px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
 html[data-theme="dark"] body.glass a.back-to-top::after { border-color: var(--g-gold2); }
 html[data-theme="dark"] body.glass a.back-to-top:hover::after { border-color: #141b2e; }
+/* bouton « haut de page » au milieu de la hauteur de l'écran, bord droit */
+body.glass a.back-to-top { top: 50%; bottom: auto; transform: translateY(-50%); }
+body.glass a.back-to-top:hover { transform: translateY(calc(-50% - 3px)); }
+/* bouton « haut de page » agrandi de 50 % */
+body.glass a.back-to-top { width: 4.5rem; height: 4.5rem; }
+body.glass a.back-to-top::after { width: 1.05rem; height: 1.05rem; margin: -0.27rem 0 0 -0.525rem; border-top-width: 3.5px; border-left-width: 3.5px; }
