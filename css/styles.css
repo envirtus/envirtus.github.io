@@ -2507,8 +2507,8 @@ a:hover.back-to-top {
 
 /* 4. How it works / Why Envirtus: full screenshot on a plain brand background */
 .accordion .area-1, .tabs .area-2 { background-color: var(--offwhite); background-repeat: no-repeat; background-position: center; background-size: contain; background-origin: content-box; padding: 2rem; }
-.accordion .area-1 { background-image: url('../images/products/inventory/dashboard.jpg'); }
-.tabs .area-2 { background-image: url('../images/products/pipeline/dashboard.jpg'); }
+.accordion .area-1 { background-image: url('../images/products/inventory/dashboard.webp'); }
+.tabs .area-2 { background-image: url('../images/products/pipeline/dashboard.webp'); }
 
 /* 5. Contrast */
 .section-title { color: #c1564c; font-family: "Montserrat", sans-serif; font-weight: 700; }

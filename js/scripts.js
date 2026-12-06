@@ -6,15 +6,9 @@
     "use strict"; 
 	
 	/* Preloader */
-	$(window).on('load', function() {
-		var preloaderFadeOutTime = 500;
-		function hidePreloader() {
-			var preloader = $('.spinner-wrapper');
-			setTimeout(function() {
-				preloader.fadeOut(preloaderFadeOutTime);
-			}, 500);
-		}
-		hidePreloader();
+	// masqué dès que la page est prête (sans attendre toutes les images)
+	$(function() {
+		setTimeout(function() { $('.spinner-wrapper').fadeOut(300); }, 100);
 	});
 
 	
