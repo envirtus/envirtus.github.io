@@ -252,3 +252,48 @@ html[data-theme="dark"] .g-theme .g-moon { display: none; }
 /* changement de thème en douceur */
 html.g-theming body.glass, html.g-theming body.glass * { transition: background-color 0.45s ease, color 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease !important; }
 body.glass .navbar-custom .navbar-brand, body.glass .navbar-custom .navbar-brand:hover, body.glass .navbar-custom .navbar-brand:focus { text-decoration: none; }
+
+/* ---------- icônes réseaux sociaux : pastilles en verre ---------- */
+body.glass .fa-stack a[href*="linkedin"] { --sb: #0a66c2; --sb2: #2f8ae0; }
+body.glass .fa-stack a[href*="x.com"] { --sb: #0f1419; --sb2: #3a4150; }
+body.glass .fa-stack a[href*="pinterest"] { --sb: #e60023; --sb2: #ff4d5e; }
+body.glass .fa-stack a[href^="mailto"] { --sb: #b8861c; --sb2: #f3c65c; }
+body.glass .fa-stack { transition: transform 0.4s var(--g-ease); }
+body.glass .fa-stack > a { position: absolute; inset: 0; display: block; border-radius: 30%; text-decoration: none; outline-offset: 3px; }
+body.glass .fa-stack .hexagon {
+	width: 100% !important; height: 100% !important; left: 0; top: 0; border-radius: 30%; overflow: hidden;
+	background: linear-gradient(140deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.45)) !important;
+	border: 1px solid rgba(255, 255, 255, 0.95);
+	box-shadow: 0 8px 18px -10px rgba(15, 23, 48, 0.45), inset 0 1px 0 #fff;
+	-webkit-backdrop-filter: blur(6px) saturate(1.6); backdrop-filter: blur(6px) saturate(1.6);
+	filter: none !important; transition: box-shadow 0.4s var(--g-ease), border-color 0.4s;
+}
+body.glass .fa-stack .hexagon::before { content: ""; position: absolute; inset: 0; background: linear-gradient(140deg, var(--sb2), var(--sb)); opacity: 0; transition: opacity 0.4s var(--g-ease); }
+body.glass .fa-stack .hexagon::after { content: ""; position: absolute; top: -20%; bottom: -20%; left: -60%; width: 40%; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.75), transparent); transform: skewX(-20deg) translateX(0); opacity: 0; }
+body.glass .fa-stack .fa-stack-1x { color: var(--sb) !important; transition: color 0.3s, transform 0.4s var(--g-ease); z-index: 1; }
+body.glass .fa-stack:hover { transform: translateY(-3px); }
+body.glass .fa-stack:hover .hexagon, body.glass .fa-stack a:focus-visible .hexagon { border-color: transparent; box-shadow: 0 12px 24px -10px var(--sb), 0 0 0 4px color-mix(in srgb, var(--sb) 16%, transparent); }
+body.glass .fa-stack:hover .hexagon::before, body.glass .fa-stack a:focus-visible .hexagon::before { opacity: 1; }
+body.glass .fa-stack:hover .hexagon::after { opacity: 1; animation: gShine 0.75s var(--g-ease) forwards; }
+body.glass .fa-stack:hover .fa-stack-1x, body.glass .fa-stack a:focus-visible .fa-stack-1x { color: #fff !important; transform: scale(1.12); }
+@keyframes gShine { to { transform: skewX(-20deg) translateX(420%); } }
+/* tailles et espacements */
+body.glass .form-2 .fa-stack { width: 3rem; height: 3rem; margin: 0 0.35rem 0.75rem; }
+body.glass .form-2 .fa-stack-1x { font-size: 1.25rem; line-height: 3rem; }
+body.glass .form-2 .x-glyph { font-size: 1.3rem; }
+body.glass .footer .footer-social { gap: 0.55rem; }
+body.glass .footer .footer-social .fa-stack { width: 2.4rem; height: 2.4rem; margin: 0; }
+body.glass .footer .footer-social .fa-stack-1x { font-size: 1rem; line-height: 2.4rem; }
+@media (min-width: 768px) {
+	body.glass .navbar-custom .fa-stack { width: 2.1rem; height: 2.1rem; margin-left: 0.5rem; }
+	body.glass .navbar-custom .fa-stack-1x { font-size: 0.9rem; line-height: 2.1rem; }
+	body.glass .navbar-custom .x-glyph { font-size: 1rem; line-height: 2.1rem; }
+}
+/* mode sombre */
+html[data-theme="dark"] body.glass .fa-stack a[href*="x.com"] { --sb: #e7e9ee; --sb2: #ffffff; }
+html[data-theme="dark"] body.glass .fa-stack a[href*="linkedin"] { --sb: #3d8bd9; --sb2: #0a66c2; }
+html[data-theme="dark"] body.glass .fa-stack a[href^="mailto"] { --sb: #f3c65c; --sb2: #e0a526; }
+html[data-theme="dark"] body.glass .fa-stack a[href*="pinterest"] { --sb: #ff4d5e; --sb2: #e60023; }
+html[data-theme="dark"] body.glass .fa-stack .hexagon { background: linear-gradient(140deg, rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.04)) !important; border-color: rgba(255, 255, 255, 0.16); box-shadow: 0 8px 18px -10px rgba(0, 0, 0, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+html[data-theme="dark"] body.glass .fa-stack a[href*="x.com"]:hover .fa-stack-1x { color: #0f1419 !important; }
+@media (prefers-reduced-motion: reduce) { body.glass .fa-stack:hover .hexagon::after { animation: none; opacity: 0; } }
