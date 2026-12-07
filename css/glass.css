@@ -163,12 +163,9 @@ body.glass .filter .element-item { padding: 8px; overflow: hidden; transition: t
 body.glass .filter .element-item img { border-radius: 14px; background: transparent !important; transition: transform 0.8s var(--g-ease); }
 body.glass .filter .element-item:hover { transform: translateY(-4px); box-shadow: var(--g-shadow-hover) !important; }
 body.glass .filter .element-item-overlay { border-radius: 14px; }
-body.glass .lightbox-basic { padding: 2rem; background: #fbf9f4 !important; box-shadow: 0 30px 80px -20px rgba(20, 27, 46, 0.45);}
+body.glass .lightbox-basic { padding: 2rem; background: var(--g-glass-strong) !important; -webkit-backdrop-filter: blur(18px) saturate(1.6); backdrop-filter: blur(18px) saturate(1.6); }
 body.glass .lightbox-basic img { border-radius: 14px; }
 body.glass .mfp-bg { background: #e9e5da; opacity: 0.75; }
-body.glass .my-mfp-slide-bottom.mfp-ready.mfp-bg { opacity: 0.95; }
-html[data-theme="dark"] body.glass .lightbox-basic { background: #18213b !important; }
-html[data-theme="dark"] body.glass .my-mfp-slide-bottom.mfp-ready.mfp-bg { opacity: 0.95; }
 
 /* ---------- compteurs ---------- */
 body.glass .counter-center .cell { min-width: 15rem; padding: 1.8rem 1.4rem; }
@@ -368,5 +365,4 @@ html[data-theme="dark"] body.glass .header .g-tagline { color: rgba(255, 255, 25
 
 /* space between menu and social icons */
 @media (min-width: 1200px) { body.glass .navbar-custom .social-icons, body.glass .navbar-custom .g-theme { position: relative; left: 3rem; } }
-html[data-theme="dark"] body.glass .lightbox-basic button.mfp-close.x-button { color: #e8ecf8 !important; opacity: 0.9; }
 body.glass .lightbox-basic .btn-solid-reg, body.glass .lightbox-basic .btn-outline-reg { margin: 0 0.5rem 0.9rem 0; }
