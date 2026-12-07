@@ -29,6 +29,7 @@
     <link href="css/magnific-popup.css" rel="stylesheet">
     <link href="css/styles.css?v=42" rel="stylesheet">
     <script>try{if(localStorage.getItem("envirtus_theme")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}</script>
+    <link href="css/contact-form.css?v=1" rel="stylesheet">
     <link href="css/glass.css?v=29" rel="stylesheet">
     <link rel="icon" type="image/png" href="images/favicon.png">
     <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -474,6 +475,31 @@
             <h2>Questions? Message us on Etsy</h2>
             <p>The fastest way to reach us is through our Etsy shop messages. You can also follow Envirtus on social media.</p>
             <p><a class="btn-solid-lg" href="https://www.etsy.com/shop/Envirtus?utm_source=website&utm_medium=button&utm_content=contact-etsy" target="_blank" rel="noopener">Message us on Etsy</a> <a class="btn-outline-lg" href="https://doshido.gumroad.com/?utm_source=website&utm_medium=button&utm_content=contact-gumroad" target="_blank" rel="noopener">Gumroad shop</a></p>
+            <div class="cf-wrap">
+                <h3 class="cf-title">Need something specific?</h3>
+                <p class="cf-intro">A change to one of our templates, a custom spreadsheet, a question before you buy: tell us what you need and we will reply by email.</p>
+                <form id="contactForm" class="cf" novalidate data-access-key="7f10c2ea-98d4-4c1b-9156-313c096dbdc0">
+                    <div class="cf-row">
+                        <label class="cf-field"><span>Your name</span><input type="text" name="name" autocomplete="name" required maxlength="80"></label>
+                        <label class="cf-field"><span>Your email</span><input type="email" name="email" autocomplete="email" required maxlength="120"></label>
+                    </div>
+                    <label class="cf-field"><span>What do you need?</span>
+                        <select name="topic" required>
+                            <option value="">Choose one</option>
+                            <option>Change to one of your templates</option>
+                            <option>A custom spreadsheet</option>
+                            <option>Question about a product</option>
+                            <option>Help with a product I bought</option>
+                            <option>Something else</option>
+                        </select>
+                    </label>
+                    <label class="cf-field"><span>Your message</span><textarea name="message" rows="5" required minlength="10" maxlength="3000"></textarea></label>
+                    <input type="checkbox" name="botcheck" class="cf-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <label class="cf-consent"><input type="checkbox" name="consent" required> <span>I agree that Envirtus uses these details to reply to me. <a href="privacy-policy.html">Privacy policy</a></span></label>
+                    <button type="submit" class="btn-solid-lg cf-send">Send message</button>
+                    <p class="cf-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
             <div class="contact-social"><span class="fa-stack"><a href="https://www.linkedin.com/company/envirtus/" target="_blank" rel="noopener" aria-label="Envirtus on LinkedIn"><span class="hexagon"></span><i class="fab fa-linkedin-in fa-stack-1x"></i></a></span><span class="fa-stack"><a href="https://x.com/envirtus_studio" target="_blank" rel="noopener" aria-label="Envirtus on X"><span class="hexagon"></span><i class="fa-stack-1x x-glyph">X</i></a></span><span class="fa-stack"><a href="https://www.instagram.com/envirtus.studio/" target="_blank" rel="noopener" aria-label="Envirtus on Instagram"><span class="hexagon"></span><i class="fab fa-instagram fa-stack-1x"></i></a></span><span class="fa-stack"><a href="https://www.facebook.com/envirtus/" target="_blank" rel="noopener" aria-label="Envirtus on Facebook"><span class="hexagon"></span><i class="fab fa-facebook-f fa-stack-1x"></i></a></span><span class="fa-stack"><a href="https://www.pinterest.com/envirtustemplates/" target="_blank" rel="noopener" aria-label="Envirtus on Pinterest"><span class="hexagon"></span><i class="fab fa-pinterest-p fa-stack-1x"></i></a></span><span class="fa-stack"><a href="mailto:contact@getenvirtus.com" aria-label="Email contact@getenvirtus.com"><span class="hexagon"></span><i class="fas fa-envelope fa-stack-1x"></i></a></span></div>
         </div></div></div>
     </div>
@@ -532,5 +558,6 @@
     <script defer src="js/isotope.pkgd.min.js"></script>
     <script defer src="js/scripts.js?v=34"></script>
     <script defer src="js/glass.js?v=5"></script>
+<script src="js/contact-form.js?v=1" defer></script>
 </body>
 </html>

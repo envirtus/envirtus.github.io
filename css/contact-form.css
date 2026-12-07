@@ -1,0 +1,28 @@
+/* Contact form (section #contact) */
+.cf-wrap { max-width: 40rem; margin: 2rem auto 2.25rem; padding: 2rem 2rem 1.5rem; text-align: left; border-radius: 22px; background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(255, 255, 255, 0.95); box-shadow: 0 24px 60px -30px rgba(20, 27, 46, 0.35); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.cf-title { margin: 0 0 0.4rem; text-align: center; }
+.cf-intro { margin: 0 0 1.5rem; text-align: center; }
+.cf-row { display: flex; gap: 1rem; }
+.cf-row .cf-field { flex: 1 1 0; min-width: 0; }
+.cf-field { display: block; margin-bottom: 1rem; }
+.cf-field > span { display: block; margin-bottom: 0.3rem; font: 600 0.8rem/1.2 "Montserrat", sans-serif; color: #141b2e; }
+.cf-field input, .cf-field select, .cf-field textarea { display: block; width: 100%; padding: 0.7rem 0.9rem; border: 1px solid #cfd3dc; border-radius: 10px; background: #fff; color: #141b2e; font: 400 0.95rem/1.4 "Open Sans", sans-serif; box-sizing: border-box; }
+.cf-field select { -webkit-appearance: none; appearance: none; background-image: url('../images/down-arrow.png'); background-position: 96% 50%; background-repeat: no-repeat; padding-right: 2.2rem; }
+.cf-field textarea { resize: vertical; min-height: 7.5rem; }
+.cf-field input:focus, .cf-field select:focus, .cf-field textarea:focus { outline: none; border-color: #c8a45d; box-shadow: 0 0 0 3px rgba(200, 164, 93, 0.25); }
+.cf-field .cf-bad { border-color: #c0392b; }
+.cf-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.cf-consent { display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.25rem 0 1.25rem; font: 400 0.82rem/1.45 "Open Sans", sans-serif; }
+.cf-consent input { margin-top: 0.2rem; flex: 0 0 auto; }
+.cf-send { display: block; margin: 0 auto; border: 0; cursor: pointer; }
+.cf-send[disabled] { opacity: 0.6; cursor: wait; }
+.cf-status { min-height: 1.5rem; margin: 1rem 0 0; text-align: center; font-weight: 600; }
+.cf-status.ok { color: #1e7a4a; }
+.cf-status.err { color: #c0392b; }
+html[data-theme="dark"] .cf-wrap { background: rgba(24, 33, 59, 0.78); border-color: rgba(255, 255, 255, 0.12); }
+html[data-theme="dark"] .cf-field > span { color: #e8ecf8; }
+html[data-theme="dark"] .cf-field input, html[data-theme="dark"] .cf-field select, html[data-theme="dark"] .cf-field textarea { background: #101830; border-color: #34406a; color: #e8ecf8; }
+html[data-theme="dark"] .cf-status.ok { color: #6fd6a0; }
+html[data-theme="dark"] .cf-status.err { color: #ff8f80; }
+@media (max-width: 600px) { .cf-row { display: block; } .cf-wrap { padding: 1.4rem 1.1rem 1.1rem; } }
+body.glass .cf .cf-send { display: block; margin: 0 auto; }
