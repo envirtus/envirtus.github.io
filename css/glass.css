@@ -368,3 +368,5 @@ html[data-theme="dark"] body.glass .header .g-tagline { color: rgba(255, 255, 25
 body.glass .lightbox-basic .btn-solid-reg, body.glass .lightbox-basic .btn-outline-reg { margin: 0 0.5rem 0.9rem 0; }
 body.glass .lightbox-basic .btn-solid-reg, body.glass .lightbox-basic .btn-outline-reg { box-sizing: border-box; display: block; width: 11rem; height: 2.9rem; padding: 0 !important; line-height: 2.9rem; text-align: center; margin: 0 0 0.9rem 0; }
 body.glass .lightbox-basic .btn-solid-reg, body.glass .lightbox-basic .btn-outline-reg { margin-left: auto; margin-right: auto; }
+.footer .footer-shops { display: flex; flex-direction: column; gap: 0.6rem; margin-top: 1.1rem; max-width: 11rem; }
+.footer .footer-shops a { display: block; width: 100%; box-sizing: border-box; margin: 0; padding: 0 !important; height: 2.6rem; line-height: 2.6rem; text-align: center; }
