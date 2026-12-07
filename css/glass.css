@@ -369,3 +369,4 @@ html[data-theme="dark"] body.glass .header .g-tagline { color: rgba(255, 255, 25
 /* space between menu and social icons */
 @media (min-width: 1200px) { body.glass .navbar-custom .social-icons, body.glass .navbar-custom .g-theme { position: relative; left: 3rem; } }
 html[data-theme="dark"] body.glass .lightbox-basic button.mfp-close.x-button { color: #e8ecf8 !important; opacity: 0.9; }
+body.glass .lightbox-basic .btn-solid-reg, body.glass .lightbox-basic .btn-outline-reg { margin: 0 0.5rem 0.9rem 0; }
